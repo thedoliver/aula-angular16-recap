@@ -1,0 +1,4 @@
+1 - Acompanhar realização do passo a passo
+2 - Seguir os passo
+3 - Realizar penas melhorias
+4 - Implementar ng content na estrutura
